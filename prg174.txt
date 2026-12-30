@@ -1,0 +1,22 @@
+public int hammingWeight(int n) {
+int cnt=0;
+while n! = 0 )
+{
+n= n&(n-1);
+System.out.println("n is: " + n);
+cnt++;
+}
+return cnt;
+}
+}
+public class Main
+{
+public static void main(String[] args) {
+Solution s = 1 new Solution();
+System.out.println(s.hammingWeight(11));
+}
+}
+n is: 10
+n is: 8
+n is: 0
+3
